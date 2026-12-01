@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# Advent of Code asks not to share puzzle inputs
+input.txt
