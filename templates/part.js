@@ -1,7 +1,11 @@
-import { readLines } from '../utils.js';
+import { readLines } from "../utils.js";
 
 const lines = readLines(import.meta.dirname);
 
-let answer = 0;
+const fn = (input) => {
+  // ...
+};
+
+const answer = fn(lines);
 
 console.log(answer);
