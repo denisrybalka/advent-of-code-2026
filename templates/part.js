@@ -2,10 +2,10 @@ import { readLines } from "../utils.js";
 
 const lines = readLines(import.meta.dirname);
 
-const fn = (input) => {
+const solve = (input) => {
   // ...
 };
 
-const answer = fn(lines);
+const answer = solve(lines);
 
 console.log(answer);
